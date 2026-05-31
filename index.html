@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Premium Glassmorphism CSS Generator | Frosted Glass UI Tool</title>
+
+  <meta
+    name="description"
+    content="Create premium glassmorphism CSS effects with live preview. Adjust blur, opacity, shadows, borders, gradients and copy clean CSS instantly."
+  />
+
+  <meta
+    name="keywords"
+    content="glassmorphism css generator, frosted glass css generator, glass UI generator, backdrop filter css, css blur effect, premium css tool"
+  />
+
+  <link rel="canonical" href="https://cristinageafar.com/mac.html" />
+  <link rel="stylesheet" href="mac.css" />
+
+  <meta property="og:title" content="Premium Glassmorphism CSS Generator" />
+  <meta property="og:description" content="Create luxury frosted glass UI effects and copy clean CSS instantly." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cristinageafar.com/mac.html" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Premium Glassmorphism CSS Generator",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Web",
+    "description": "A free online glassmorphism CSS generator with live preview, blur controls, transparency controls, shadows, borders, gradients and copyable CSS.",
+    "url": "https://cristinageafar.com/mac.html",
+    "creator": {
+      "@type": "Person",
+      "name": "Cristina Geafar",
+      "url": "https://cristinageafar.com"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is glassmorphism CSS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Glassmorphism CSS is a UI style that creates a frosted glass look using transparent backgrounds, backdrop blur, soft borders and shadows."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I create a frosted glass effect in CSS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use background transparency, backdrop-filter blur, border radius, a semi-transparent border and a soft box-shadow."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use the generated CSS in commercial projects?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can copy the generated CSS and use it in personal or commercial projects."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <div class="noise"></div>
+  <div class="cursor-light" id="cursorLight"></div>
+
+  <header class="site-header">
+    <a href="https://cristinageafar.com/" class="brand">
+      Cristina<span>Studio</span>
+    </a>
+
+    <nav class="nav">
+      <a href="https://cristinageafar.com/">Home</a>
+      <a href="https://cristinageafar.com/webdesigner.html">Services</a>
+      <a href="#generator">Generator</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Free Premium CSS Tool</p>
+
+        <h1>
+          Glassmorphism
+          <span>CSS Generator</span>
+        </h1>
+
+        <<p class="hero-text">
+  Design luxury frosted glass UI cards visually.
+  Adjust the blur, opacity, border, radius and shadow — then copy clean CSS and use it in HTML, React or landing pages.
+</p>
+
+        <div class="hero-actions">
+          <a href="#generator" class="main-btn">Open Generator</a>
+          <a href="#learn" class="ghost-btn">How it works</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="hero-glass-card card-back">
+          <span></span>
+        </div>
+
+        <div class="hero-glass-card card-front">
+          <p>Premium UI Card</p>
+          <h2>Frosted Glass</h2>
+          <div class="hero-line"></div>
+          <div class="hero-stats">
+            <div>
+              <strong>18px</strong>
+              <small>Blur</small>
+            </div>
+            <div>
+              <strong>0.24</strong>
+              <small>Opacity</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-pill pill-one">backdrop-filter</div>
+        <div class="hero-pill pill-two">copy CSS</div>
+      </div>
+    </section>
+
+    <section id="generator" class="studio">
+      <div class="studio-header">
+        <div>
+          <p class="eyebrow">Interactive CSS Studio</p>
+<h2>Customize. Preview. Copy.</h2>
+<p class="studio-subtitle">
+  Move the sliders, choose a background mood, preview the frosted glass effect live and copy the generated CSS for your own project.
+</p>
+        </div>
+
+        <div class="studio-buttons">
+          <button id="randomizeBtn" class="main-btn small" type="button">Randomize</button>
+          <button id="resetBtn" class="ghost-btn small" type="button">Reset</button>
+        </div>
+      </div>
+
+      <div class="studio-grid">
+        <section class="preview-shell">
+          <div id="previewStage" class="preview-stage theme-aurora">
+            <div class="shape shape-one"></div>
+            <div class="shape shape-two"></div>
+            <div class="shape shape-three"></div>
+            <div class="shape shape-four"></div>
+
+            <div class="dashboard-lines">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <article id="glassCard" class="glass-card">
+              <div class="card-label">
+                <span></span>
+                Live Preview
+              </div>
+
+              <h3>Luxury glass interface</h3>
+
+              <p>
+                A polished frosted-glass card for dashboards, portfolios,
+                landing pages and modern web interfaces.
+              </p>
+
+              <div class="card-preview-grid">
+                <div>
+                  <strong>UI</strong>
+                  <small>Modern</small>
+                </div>
+                <div>
+                  <strong>CSS</strong>
+                  <small>Ready</small>
+                </div>
+              </div>
+            </article>
+
+            <article class="mini-card mini-card-one">
+              <strong>Blur</strong>
+              <span id="miniBlur">18px</span>
+            </article>
+
+            <article class="mini-card mini-card-two">
+              <strong>Shadow</strong>
+              <span id="miniShadow">48px</span>
+            </article>
+          </div>
+        </section>
+
+        <aside class="control-panel">
+          <div class="panel-section">
+            <h3>Glass controls</h3>
+
+            <label class="range-control">
+              <span>Blur <b id="blurValue">18px</b></span>
+              <input id="blurRange" type="range" min="0" max="45" value="18" />
+            </label>
+
+            <label class="range-control">
+              <span>Opacity <b id="opacityValue">0.24</b></span>
+              <input id="opacityRange" type="range" min="4" max="60" value="24" />
+            </label>
+
+            <label class="range-control">
+              <span>Radius <b id="radiusValue">34px</b></span>
+              <input id="radiusRange" type="range" min="0" max="70" value="34" />
+            </label>
+
+            <label class="range-control">
+              <span>Border <b id="borderValue">0.34</b></span>
+              <input id="borderRange" type="range" min="0" max="90" value="34" />
+            </label>
+
+            <label class="range-control">
+              <span>Shadow blur <b id="shadowBlurValue">48px</b></span>
+              <input id="shadowBlurRange" type="range" min="0" max="100" value="48" />
+            </label>
+
+            <label class="range-control">
+              <span>Shadow opacity <b id="shadowOpacityValue">0.28</b></span>
+              <input id="shadowOpacityRange" type="range" min="0" max="70" value="28" />
+            </label>
+          </div>
+
+          <div class="panel-section">
+            <h3>Background mood</h3>
+
+            <div class="theme-grid">
+              <button class="theme-btn active" data-theme="aurora" type="button">
+                <span class="theme-dot aurora-dot"></span>
+                Aurora
+              </button>
+
+              <button class="theme-btn" data-theme="neon" type="button">
+                <span class="theme-dot neon-dot"></span>
+                Neon
+              </button>
+
+              <button class="theme-btn" data-theme="gold" type="button">
+                <span class="theme-dot gold-dot"></span>
+                Gold
+              </button>
+
+              <button class="theme-btn" data-theme="ice" type="button">
+                <span class="theme-dot ice-dot"></span>
+                Ice
+              </button>
+            </div>
+          </div>
+
+          <div class="panel-section code-panel">
+            <div class="code-top">
+              <h3>Generated CSS</h3>
+              <button id="copyBtn" type="button">Copy</button>
+            </div>
+
+            <pre><code id="cssOutput"></code></pre>
+            <p id="copyMessage" class="copy-message"></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="learn" class="learn-section">
+      <div class="learn-card large">
+        <p class="eyebrow">SEO Content</p>
+        <h2>Free glassmorphism CSS generator for modern websites</h2>
+        <p>
+          This free glassmorphism CSS generator helps you create a premium frosted glass effect
+          without writing the CSS manually. You can adjust transparency, blur, radius, border opacity
+          and shadows while seeing the result instantly in a live preview.
+        </p>
+        <p>
+          The generated CSS works well for landing pages, dashboards, portfolio cards, login forms,
+          pricing cards, SaaS interfaces and modern UI sections. Copy the code and paste it directly
+          into your HTML, CSS, React or frontend project.
+        </p>
+      </div>
+
+      <div class="learn-grid">
+        <article class="learn-card">
+          <h3>What is glassmorphism?</h3>
+          <p>
+            Glassmorphism is a visual design style that makes elements look like frosted glass.
+            It uses transparent backgrounds, blur, soft borders and layered colorful backgrounds.
+          </p>
+        </article>
+
+        <article class="learn-card">
+          <h3>Best CSS properties</h3>
+          <p>
+            The most important properties are background rgba, backdrop-filter, border-radius,
+            border and box-shadow. Together, they create the frosted-glass depth.
+          </p>
+        </article>
+
+        <article class="learn-card">
+          <h3>Accessibility tip</h3>
+          <p>
+            Keep enough contrast between the text and the background. A beautiful glass effect
+            still needs readable text, especially on mobile screens.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq">
+      <p class="eyebrow">FAQ</p>
+      <h2>Glassmorphism CSS questions</h2>
+
+      <details>
+        <summary>Can I use this CSS in commercial projects?</summary>
+        <p>Yes. You can use the generated CSS in personal and commercial websites.</p>
+      </details>
+
+      <details>
+        <summary>Does backdrop-filter work everywhere?</summary>
+        <p>
+          It works in most modern browsers. For older browsers, you should test the layout and keep
+          the design readable even if blur support is limited.
+        </p>
+      </details>
+
+      <details>
+        <summary>What makes a glassmorphism effect look premium?</summary>
+        <p>
+          A premium result usually needs a low-opacity background, strong enough blur,
+          a subtle border, soft shadow and a rich background behind the card.
+        </p>
+      </details>
+    </section>
+
+    <section class="cta">
+      <h2>Want a custom interactive tool for your website?</h2>
+      <p>
+        I build modern frontend experiences, interactive web tools, 3D websites and AI-powered interfaces.
+      </p>
+      <a class="main-btn" href="https://cristinageafar.com/webdesigner.html">View Services</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Cristina Geafar. Premium web tools and interactive frontend experiments.</p>
+  </footer>
+
+  <script src="mac.js"></script>
+</body>
+</html>
